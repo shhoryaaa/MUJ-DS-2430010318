@@ -59,7 +59,7 @@ MUJ-DS-2430010318/
 |-- notebooks/
     |-- README.md
 |-- presentations/
-    |-- Chest_XRay_Disease_Classification_Presentation  -  Repaired.pptx
+    |-- Chest_XRay_Disease_Classification_Presentation.pptx
     |-- PRESENTATION_CHECKLIST.md
     |-- README.md
 |-- resources/
